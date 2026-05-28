@@ -41,7 +41,7 @@ public class Main implements A, B{
 
 
 
-//        flatMapExample(nestedList);
+        flatMapExample(nestedList);
 
 //        groupEmployeeBySalary(empList);
 
