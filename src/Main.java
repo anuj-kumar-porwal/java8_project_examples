@@ -8,6 +8,7 @@ import java.util.stream.Stream;
 public class Main implements A, B{
     public static void main(String[] args) {
 
+        System.out.println("hello java 8");
 
         Main m = new Main();
         m.show();
